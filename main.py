@@ -6,4 +6,7 @@ print(holder)
 name = "sahand"
 print("is your multiply correct?")
 
-print("let's add two number")
+a = 20
+b = 45
+sum = a + b
+print(sum)
