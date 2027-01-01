@@ -1,4 +1,4 @@
 a = 5
 b = 14
-
-print(1 * b)
+holder = a * b
+print(holder)
